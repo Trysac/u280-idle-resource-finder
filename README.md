@@ -15,8 +15,10 @@ Find idle cloud resources in a provider-neutral JSON inventory: unattached volum
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-idle-resource-finder
+pip install "git+https://github.com/Trysac/u280-idle-resource-finder"
 ```
 
 Python >= 3.10. No runtime dependencies.
